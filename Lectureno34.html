@@ -1,0 +1,40 @@
+<!--element only navigation-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{ display:flex;
+            background : grey;
+        }
+        ul li{
+            list-style: none;
+            margin: 0 23px;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        let b = document.body
+        const changeBodyRed = () =>{
+            document.body.firstElementChild.style.background = "red"
+        }
+        console.log("First child of b is:",b.firstChild)
+        console.log("First Element Chid OF b is:", b.firstElementChild )
+    </script>
+    <navbar>
+        <ul>
+            <li>Home</li>
+            <li>About me</li>
+            <li>Contact me</li>
+
+        </ul>
+    </navbar>
+    <div class = "container">
+        <p> i am a coder!</p>
+    </div>
+</body>
+</html>
