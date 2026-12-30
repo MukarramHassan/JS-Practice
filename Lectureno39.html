@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let user = prompt("Enter S,W or G")
+        let cpuI = Math.floor( Math.random()*2);
+        let cpu = ["S","W","G"][cpuI]
+         
+        const match = (cpu, user)=>{
+            if (cpu ===user ){
+                return 0
+            } else if( cpu == "S" && user == "W") {
+                return "cpu"
+            }
+              else if( cpu == "G" && user == "W") {
+                return "user"
+            }
+              else if( cpu == "S" && user == "G") {
+                return "user"
+            }
+        }
+        let result = match (cpu,user)
+    </script>
+</body>
+</html>

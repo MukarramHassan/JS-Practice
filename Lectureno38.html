@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav{
+            display: flex;
+            background-color: gray;
+            margin: 0;
+            padding: 0;
+        }
+        .nav li{
+            list-style:none;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <li>Home</li>
+        <li>About</li>
+        <li>Blog</li>
+        <li>Contact</li>
+    </nav>
+    <table>
+        <td>Hello1</td>
+        <td>Hello2</td>
+        <td>Hello3</td>
+    </table>
+    <script>
+        document.getElementByTagName("nav")[0].firstElementChild.style.color = "green";
+        document.getElementByTagName("nav")[0]. LastElementChild.style.color = "green";
+
+        Array.from(document.getElementByTagName("li").forEach(element =>{
+            element.style.background = "red"
+        }))
+
+        
+    </script>
+</body>
+</html>

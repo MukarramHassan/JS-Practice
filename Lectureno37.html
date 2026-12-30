@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="Box"  id="id1">This is an element no 01</div>
+    <div  class="Box" id="id2">This is an element no 02</div>
+    <script>
+
+    // to check if element matches the given css selector  
+    let id1 = document.getElementByID("id1")
+    console.log(id1)
+    console.log(id1.matches(".class"))
+ 
+    // to look for the nearest ancestor that matches
+    // the given css-slector the elem itself is also checked
+    console.log(sp1.closest(".box"))
+
+    //returns true if elemB is inside elemA
+    // (a decendant of elemA) or when elemA
+    console.log(id1.contains(sp1))
+    </script>
+</body>
+</html>
