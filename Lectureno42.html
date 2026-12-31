@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--getter and setter method-->
+    <div id = "first" class="hey" data-game="mario">
+        i am first container
+    </div>
+<script>
+    let a = first.getAttribute("class")
+    console.log(a)
+    console.log(first.hasAttribute("class"))
+    first.setAttribute("hidden","true")
+    console.log(first.hasAttribute("class"))
+    console.log(first.removeAttribute("class"))
+    console.log(first.dataset)
+</script>
+</body>
+</html>
