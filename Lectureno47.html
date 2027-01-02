@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser Events</title>
+</head>
+<body>
+<div class ="container">
+<button onclick="alert(`hello`)">Click Me </button>
+</div>
+    <script>
+ let a = 6;
+ console.log(a)
+  let a1 = document.getElementsByClassName("container")[0]
+  a1.onclick = () =>{
+    let b = document.getElementsByName("container")[0]
+    b.innerHTML = "Hello World!"
+  }
+  // the action that are written in js file
+  //  will overwrite in inline attributes 
+    </script>
+
+</body>
+</html>

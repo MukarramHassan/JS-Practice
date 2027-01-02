@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Event Listener & Remove Event Listener</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    
+    <div> 
+        <button id = "btn"> Click Me</button>
+    </div>
+    
+    <script>
+
+    btn.addEventListener(`click`, function(e){
+      alert("hello 1")
+    })
+
+     btn.addEventListener(`click`, function(e){
+      alert("hello 1")
+    })
+
+       let a = prompt(" what is your fav no?")
+       if (a==2){
+           btn.removeEventListener(`click`,function(e){
+            alert("hello 1")
+           })
+       }
+
+    </script>   
+</body>
+</html>
